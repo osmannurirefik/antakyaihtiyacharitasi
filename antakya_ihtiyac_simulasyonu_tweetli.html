@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_7a91eb2f57a9eda30e88362671e75bc5 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_7a91eb2f57a9eda30e88362671e75bc5" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_7a91eb2f57a9eda30e88362671e75bc5 = L.map(
+                "map_7a91eb2f57a9eda30e88362671e75bc5",
+                {
+                    center: [36.202, 36.16],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 10,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_af5107bd70cee071f8c41b4dbbb2b801 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_af5107bd70cee071f8c41b4dbbb2b801.addTo(map_7a91eb2f57a9eda30e88362671e75bc5);
+        
+    
+            var circle_marker_69fc9960b80dac7b6d82497fedf810ae = L.circleMarker(
+                [36.2, 36.14],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_7a91eb2f57a9eda30e88362671e75bc5);
+        
+    
+        var popup_c82a6473648baa7f63f5351ec21c350e = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9fea9fe3e625af1773bc35dca48dbe52 = $(`<div id="html_9fea9fe3e625af1773bc35dca48dbe52" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:14px;">         <b style="color: #2C3E50;">Defne</b><br>         <b>İhtiyaçlar (3):</b><br>         💧 Su<br>🍲 Gıda<br>🛏️ Battaniye<br>         <b>Tweetler:</b><br>         <a href="https://twitter.com/example/status/Defne_0" target="_blank">Tweet 1</a><br><a href="https://twitter.com/example/status/Defne_1" target="_blank">Tweet 2</a><br><a href="https://twitter.com/example/status/Defne_2" target="_blank">Tweet 3</a>     </div>     </div>`)[0];
+                popup_c82a6473648baa7f63f5351ec21c350e.setContent(html_9fea9fe3e625af1773bc35dca48dbe52);
+            
+        
+
+        circle_marker_69fc9960b80dac7b6d82497fedf810ae.bindPopup(popup_c82a6473648baa7f63f5351ec21c350e)
+        ;
+
+        
+    
+    
+            var circle_marker_3e067197789b33c2ff8c001d9bed1a10 = L.circleMarker(
+                [36.184, 36.164],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_7a91eb2f57a9eda30e88362671e75bc5);
+        
+    
+        var popup_fb5e9bbe2a26578b383851146786d7ff = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_e2e0b048ad5ce60e4836dae66548017c = $(`<div id="html_e2e0b048ad5ce60e4836dae66548017c" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:14px;">         <b style="color: #2C3E50;">Harbiye</b><br>         <b>İhtiyaçlar (2):</b><br>         🧥 Giysi<br>👶 Çocuk Bezi<br>         <b>Tweetler:</b><br>         <a href="https://twitter.com/example/status/Harbiye_0" target="_blank">Tweet 1</a><br><a href="https://twitter.com/example/status/Harbiye_1" target="_blank">Tweet 2</a>     </div>     </div>`)[0];
+                popup_fb5e9bbe2a26578b383851146786d7ff.setContent(html_e2e0b048ad5ce60e4836dae66548017c);
+            
+        
+
+        circle_marker_3e067197789b33c2ff8c001d9bed1a10.bindPopup(popup_fb5e9bbe2a26578b383851146786d7ff)
+        ;
+
+        
+    
+    
+            var circle_marker_0c144935ad47011cd0cb43db54ead255 = L.circleMarker(
+                [36.202, 36.16],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_7a91eb2f57a9eda30e88362671e75bc5);
+        
+    
+        var popup_e585642e50fea22ee2375d29f29edeae = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_6da9049d465b8a459516fb8cbba7215e = $(`<div id="html_6da9049d465b8a459516fb8cbba7215e" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:14px;">         <b style="color: #2C3E50;">Antakya Merkez</b><br>         <b>İhtiyaçlar (3):</b><br>         🧴 Temizlik Malzemesi<br>🥗 Yiyecek<br>💧 Su<br>         <b>Tweetler:</b><br>         <a href="https://twitter.com/example/status/Antakya Merkez_0" target="_blank">Tweet 1</a><br><a href="https://twitter.com/example/status/Antakya Merkez_1" target="_blank">Tweet 2</a><br><a href="https://twitter.com/example/status/Antakya Merkez_2" target="_blank">Tweet 3</a>     </div>     </div>`)[0];
+                popup_e585642e50fea22ee2375d29f29edeae.setContent(html_6da9049d465b8a459516fb8cbba7215e);
+            
+        
+
+        circle_marker_0c144935ad47011cd0cb43db54ead255.bindPopup(popup_e585642e50fea22ee2375d29f29edeae)
+        ;
+
+        
+    
+    
+            var circle_marker_e391195cb694dfffbbce5e1a23846848 = L.circleMarker(
+                [36.276, 36.065],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_7a91eb2f57a9eda30e88362671e75bc5);
+        
+    
+        var popup_0cc19d2e2cd9c523fffb401e11d34862 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_be0a3b8b5b9ce55fbe11d34f6503f026 = $(`<div id="html_be0a3b8b5b9ce55fbe11d34f6503f026" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:14px;">         <b style="color: #2C3E50;">Reyhanlı</b><br>         <b>İhtiyaçlar (2):</b><br>         🏥 Sağlık<br>💊 İlaç<br>         <b>Tweetler:</b><br>         <a href="https://twitter.com/example/status/Reyhanlı_0" target="_blank">Tweet 1</a><br><a href="https://twitter.com/example/status/Reyhanlı_1" target="_blank">Tweet 2</a>     </div>     </div>`)[0];
+                popup_0cc19d2e2cd9c523fffb401e11d34862.setContent(html_be0a3b8b5b9ce55fbe11d34f6503f026);
+            
+        
+
+        circle_marker_e391195cb694dfffbbce5e1a23846848.bindPopup(popup_0cc19d2e2cd9c523fffb401e11d34862)
+        ;
+
+        
+    
+    
+            var circle_marker_614283291a4ef842da0da428752c6823 = L.circleMarker(
+                [36.107, 35.961],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_7a91eb2f57a9eda30e88362671e75bc5);
+        
+    
+        var popup_8d6f9b1bfdf6fc73ff2358b0755cfa79 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_1ed62b87b1bca057a66d20df3fbd400c = $(`<div id="html_1ed62b87b1bca057a66d20df3fbd400c" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:14px;">         <b style="color: #2C3E50;">Samandağ</b><br>         <b>İhtiyaçlar (2):</b><br>         🔥 Isınma<br>🪵 Yakacak<br>         <b>Tweetler:</b><br>         <a href="https://twitter.com/example/status/Samandağ_0" target="_blank">Tweet 1</a><br><a href="https://twitter.com/example/status/Samandağ_1" target="_blank">Tweet 2</a>     </div>     </div>`)[0];
+                popup_8d6f9b1bfdf6fc73ff2358b0755cfa79.setContent(html_1ed62b87b1bca057a66d20df3fbd400c);
+            
+        
+
+        circle_marker_614283291a4ef842da0da428752c6823.bindPopup(popup_8d6f9b1bfdf6fc73ff2358b0755cfa79)
+        ;
+
+        
+    
+    
+            var circle_marker_fc79dc02079a303748e719a3343c106b = L.circleMarker(
+                [36.287, 36.174],
+                {"bubblingMouseEvents": true, "color": "green", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "green", "fillOpacity": 0.8, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12, "stroke": true, "weight": 3}
+            ).addTo(map_7a91eb2f57a9eda30e88362671e75bc5);
+        
+    
+        var popup_8a16fd4e9a1517028af0cb96091223ba = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_0f200445fdc38abc91338e982cdd5017 = $(`<div id="html_0f200445fdc38abc91338e982cdd5017" style="width: 100.0%; height: 100.0%;">     <div style="font-family:Arial; font-size:14px;">         <b style="color: #2C3E50;">Kırıkhan</b><br>         <b>İhtiyaçlar (2):</b><br>         🧥 Giysi<br>💧 Su<br>         <b>Tweetler:</b><br>         <a href="https://twitter.com/example/status/Kırıkhan_0" target="_blank">Tweet 1</a><br><a href="https://twitter.com/example/status/Kırıkhan_1" target="_blank">Tweet 2</a>     </div>     </div>`)[0];
+                popup_8a16fd4e9a1517028af0cb96091223ba.setContent(html_0f200445fdc38abc91338e982cdd5017);
+            
+        
+
+        circle_marker_fc79dc02079a303748e719a3343c106b.bindPopup(popup_8a16fd4e9a1517028af0cb96091223ba)
+        ;
+
+        
+    
+</script>
+</html>
